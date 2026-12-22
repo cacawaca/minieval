@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 559" width="1200" height="559" role="img" aria-label="minieval: Did that prompt change break something?">
+<clipPath id="c"><rect width="1200" height="559" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="559" fill="#15181B"/>
+<rect width="1200" height="196" fill="#6FCFB0"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">minieval</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">Did that prompt change break something?</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Building AI apps</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#6FCFB0">$</tspan><tspan fill="#fff"> npx github:cacawaca/minieval cases.jsonl --cmd "node bot.js v2" --runs 10 --baseline before.j…</tspan></text>
+<text x="48" y="273" xml:space="preserve">case       passed  rate  95% interval  result</text>
+<text x="48" y="300" xml:space="preserve">refund       2/10   20%  6%-51%        FAIL, flaky</text>
+<text x="48" y="327" xml:space="preserve">    8x not-contains: the output contains "As an AI"</text>
+<text x="48" y="354" xml:space="preserve">    for example: Refunds take 5 days. As an AI, I cannot check your order.</text>
+<text x="48" y="381" xml:space="preserve">trip-json   10/10  100%  72%-100%      pass</text>
+<text x="48" y="408" xml:space="preserve">hours        9/10   90%  60%-98%       FAIL, flaky</text>
+<text x="48" y="435" xml:space="preserve">    1x regex: no match for /\d+:\d\d/</text>
+<text x="48" y="462" xml:space="preserve">    for example: We are open around the clock, every day of the week.</text>
+<text x="48" y="489" xml:space="preserve"></text>
+<text x="48" y="516" xml:space="preserve">1 of 3 cases passed, 30 runs in 4.2 s</text>
+</g>
+<rect y="499" width="1200" height="60" fill="url(#f)"/><defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#15181B" stop-opacity="0"/><stop offset="1" stop-color="#15181B"/></linearGradient></defs>
+</g>
+</svg>

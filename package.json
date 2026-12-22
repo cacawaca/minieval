@@ -1,0 +1,37 @@
+{
+  "name": "minieval",
+  "version": "0.1.0",
+  "description": "A tiny prompt regression test runner: any command as the model, repeated runs, pass rates with confidence intervals, comparison with a baseline.",
+  "type": "module",
+  "bin": {
+    "minieval": "bin/minieval.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "eval",
+    "evals",
+    "prompt-testing",
+    "regression-testing",
+    "flaky",
+    "prompt-engineering",
+    "ai",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/minieval.git"
+  }
+}
